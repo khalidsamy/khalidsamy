@@ -57,7 +57,10 @@ https://github.com/khalidsamy/Perfume-Data-Preprocessing-Project
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=khalidsamy&theme=github_dark" />
 </p>
----
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=khalidsamy&theme=github-dark&hide_border=true" />
+</p>
+
 
 # 🌍 Connect With Me
 
