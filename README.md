@@ -1,70 +1,76 @@
 # Hi 👋 I'm Khalid Samy
-
-💻 Front-End Developer (React)  
-🎓 Business Informatics Student – Helwan National University  
-🚀 React Intern at Digital Egypt Pioneers Initiative (DEPI)
-
----
-
-## 👨‍💻 About Me
-
-I’m a front-end developer passionate about building modern, interactive, and responsive web applications.
-
-Currently working with **React.js** to create dynamic user interfaces and improve user experience.
-
-I also have a background in **Digital Marketing**, including SEO, content strategy, and social media marketing.
+I also have experience in:
+- Digital Marketing
+- SEO
+- Content Strategy
+- Front-End Development
 
 ---
 
-<p align="left">
+# 🛠️ Tech Stack
 
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
-
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-
-</p>
-
----
-
-## 🚀 Featured Projects
-
-### Portfolio Website
-🔗 https://khalid-samy.vercel.app/
-
-A personal portfolio showcasing my projects and skills in front-end development.
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
+![SQL](https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 ---
 
-## 📫 Contact Me
+# 📂 Featured Projects
 
-📧 Email: khalidsamy1231@gmail.com  
-📱 Phone: +20 1148712424  
-💼 LinkedIn: https://www.linkedin.com/in/khalid-samy/  
+## 📊 Perfume Data Preprocessing Project
+A complete data preprocessing and exploratory data analysis project using Python.
+
+### Project Features:
+- Data Cleaning
+- Handling Missing Values
+- Removing Duplicates
+- Data Visualization
+- Correlation Analysis
+- Outlier Detection
+
+### Tools Used:
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+
+🔗 Repository Link:
+https://github.com/khalidsamy/Perfume-Data-Preprocessing-Project
 
 ---
 
-⭐ Always learning and building new things.
+# 📈 GitHub Stats
+
+![Khalid's GitHub stats](https://github-readme-stats.vercel.app/api?username=khalidsamy&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=khalidsamy&layout=compact&theme=tokyonight)
 
 ---
 
-## 📊 GitHub Stats
+# 🌍 Connect With Me
 
-![](https://github-readme-streak-stats.herokuapp.com/?user=khalidsamy&theme=tokyonight)
-
-![](https://github-readme-stats.vercel.app/api?username=khalidsamy&show_icons=true&theme=tokyonight)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=khalidsamy&layout=compact&theme=tokyonight)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:khalidsmhran@gmail.com)
 
 ---
 
-## 🐍 Contribution Snake
+# 🎯 Current Goals
 
-![snake gif](https://github.com/khalidsamy/khalidsamy/blob/output/github-contribution-grid-snake.svg)
+- Build strong Data Analysis projects
+- Learn Machine Learning
+- Improve SQL & Power BI skills
+- Participate in Kaggle competitions
+- Build a professional portfolio for internships and remote opportunities
+
+---
+
+⭐ Always learning, building, and improving.
