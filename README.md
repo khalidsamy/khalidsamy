@@ -51,9 +51,11 @@ https://github.com/khalidsamy/Perfume-Data-Preprocessing-Project
 # 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=khalidsamy&show_icons=true&theme=github_dark" height="180em" />
-  
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=khalidsamy&layout=compact&theme=github_dark" height="180em" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=khalidsamy&theme=github_dark" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=khalidsamy&theme=github_dark" />
 </p>
 ---
 
