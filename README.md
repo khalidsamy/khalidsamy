@@ -1,10 +1,8 @@
 # Hi 👋 I'm Khalid Samy
-I also have experience in:
-- Digital Marketing
-- SEO
-- Content Strategy
-- Front-End Development
 
+📊 Data Analysis & Frontend Development
+🎓 Business Informatics Student – Helwan National University
+🐍 Python | SQL | React | Data Visualization
 ---
 
 # 🛠️ Tech Stack
