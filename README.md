@@ -120,11 +120,11 @@ https://github.com/khalidsamy/Perfume-Data-Preprocessing-Project
 
 <p align="center">
 
-<a href="https://www.linkedin.com/in/ضع_رابط_لينكدإن">
+<a href="https://www.linkedin.com/in/khalid-samy/">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="mailto:khalidsmhran@gmail.com">
+<a href="mailto:khalidsamy1231@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
