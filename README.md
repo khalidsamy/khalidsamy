@@ -1,14 +1,26 @@
-# Hi 👋 I'm Khalid Samy
+<h1 align="center">Hi 👋, I'm Khalid Samy</h1>
+
+<h3 align="center">
+Aspiring Data Analyst | Business Informatics & Digital Transformation Graduate
+</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=28&pause=1000&color=38BDF8&center=true&vCenter=true&width=900&lines=Business+Informatics+Student;Data+Analysis+%26+Frontend+Development;Python+%7C+SQL+%7C+React+%7C+Power+BI;Always+Learning+New+Technologies+⚡" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3500&pause=1000&color=38BDF8&center=true&vCenter=true&width=900&lines=Aspiring+Data+Analyst;Business+Informatics+Graduate;Power+BI+%7C+Excel+%7C+SQL;Turning+Data+Into+Insights+📊;Always+Learning+🚀" />
 </p>
 
-<p align="center">
-🎓 Business Informatics Student – Helwan National University <br>
-📊 Passionate about Data Analysis, Visualization, and Frontend Development <br>
-🐍 Python | SQL | React | Power BI | Data Visualization
-</p>
+---
+
+## 👨‍💻 About Me
+
+🎓 Business Informatics & Digital Transformation Graduate from Helwan National University
+
+📊 Passionate about **Data Analytics, Business Intelligence, and Data Visualization**
+
+🌱 Currently learning **SQL & Python** to strengthen my analytical skills
+
+📈 Interested in solving real business problems using data
+
+🎯 Goal: Become a professional Data Analyst and continuously improve through practical projects
 
 ---
 
@@ -16,51 +28,64 @@
 
 <p align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge)
-![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
+<img src="https://skillicons.dev/icons?i=python,git,github,html,css,javascript,react" />
 
-![SQL](https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![Power%20BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+<br><br>
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+<img src="https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
+
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
 
 </p>
 
 ---
 
+# 📚 Currently Learning
+
+- SQL for Data Analytics
+- Python for Data Analysis
+- Power BI
+- Microsoft Excel
+- Data Visualization
+- Business Intelligence
+
+---
+
 # 📂 Featured Projects
 
-## 📊 Perfume Data Preprocessing Project
+### 📊 Business Intelligence Dashboard
 
-A complete Data Preprocessing and Exploratory Data Analysis project using Python libraries.
+Interactive Power BI dashboard built as part of my university coursework.
 
-### ✨ Project Features
+**Highlights**
 
-- Data Cleaning
-- Handling Missing Values
-- Removing Duplicates
-- Data Visualization
-- Correlation Analysis
-- Outlier Detection
-- Exploratory Data Analysis (EDA)
+- KPI Dashboard
+- Power Query
+- DAX Measures
+- Data Modeling
+- Interactive Reports
 
-### 🧰 Tools Used
+---
+
+### 🌸 Perfume Data Preprocessing
+
+Exploratory Data Analysis & Data Cleaning project using Python.
+
+**Tools**
 
 - Pandas
 - NumPy
 - Matplotlib
 - Seaborn
 
-🔗 Repository Link:  
+🔗 Repository
+
 https://github.com/khalidsamy/Perfume-Data-Preprocessing-Project
 
 ---
@@ -68,16 +93,26 @@ https://github.com/khalidsamy/Perfume-Data-Preprocessing-Project
 # 📈 GitHub Stats
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=khalidsamy&theme=github_dark" height="200em" />
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=khalidsamy&show_icons=true&theme=github_dark&hide_border=true"/>
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=khalidsamy&layout=compact&theme=github_dark&hide_border=true"/>
+
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=khalidsamy&theme=github_dark" height="200em" />
+
+<img src="https://streak-stats.demolab.com?user=khalidsamy&theme=github-dark&hide_border=true"/>
+
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=khalidsamy&theme=github-dark&hide_border=true" />
-</p>
+---
+
+# 🏆 Certifications
+
+- EF SET English Certificate (B2 Upper Intermediate)
+- Digital Egypt Pioneers Initiative (DEPI)
+- LinkedIn Learning Certifications
 
 ---
 
@@ -85,24 +120,30 @@ https://github.com/khalidsamy/Perfume-Data-Preprocessing-Project
 
 <p align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com)
+<a href="https://www.linkedin.com/in/ضع_رابط_لينكدإن">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
 
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:khalidsmhran@gmail.com)
+<a href="mailto:khalidsmhran@gmail.com">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
 
 </p>
 
 ---
 
-# 🎯 Current Goals
+# 🎯 2026 Goals
 
-- Build strong Data Analysis projects
-- Learn Machine Learning & AI
-- Improve SQL & Power BI skills
-- Participate in Kaggle competitions
-- Build a professional portfolio for internships and remote opportunities
+- Build a strong Data Analytics portfolio
+- Master SQL
+- Improve Power BI skills
+- Learn Python for Data Analysis
+- Land my first Data Analytics Internship
 
 ---
 
 <p align="center">
-⭐ Always learning, building, and improving.
+
+⭐ <b>Learning consistently. Building practical projects. Growing one step at a time.</b>
+
 </p>
