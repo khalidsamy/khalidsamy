@@ -23,26 +23,37 @@ I graduated in 2026 with a BBA in Business Informatics and Digital Transformatio
 ## Selected work
 
 **Masar · مسار** · React, TypeScript, Cloudflare Workers
+
 A free Arabic course that teaches Excel and data analysis step by step. Lessons are in Egyptian Arabic with English technical terms, and every lesson is mirrored in English. Two lessons are live and more are on the way.
+
 [<img src="assets/icons/globe.svg" alt="masar.masarlearn.workers.dev" width="15" />](https://masar.masarlearn.workers.dev/) &nbsp; [<img src="assets/icons/github.svg" alt="Masar code" width="15" />](https://github.com/khalidsamy/masar)
 
 **Thabat** · React 19, Express, MongoDB
+
 A Quran memorisation tracker built around revision pacing and streaks instead of page counts. The React front end talks to an Express and MongoDB API with JWT auth, progress analytics, a leaderboard, achievements and an AI assistant.
+
 [<img src="assets/icons/github.svg" alt="Thabat code" width="15" />](https://github.com/khalidsamy/thabat) · [API](https://github.com/khalidsamy/thabat-backend)
 
 **Ahmed Nasser portfolio** · React, Vite, Tailwind, Framer Motion
+
 A portfolio site I built for a client.
+
 [<img src="assets/icons/globe.svg" alt="Ahmed Nasser portfolio, live site" width="15" />](https://ahmed-nasser-portfolio.vercel.app) &nbsp; [<img src="assets/icons/github.svg" alt="Ahmed Nasser portfolio code" width="15" />](https://github.com/khalidsamy/ahmed-nasser-portfolio)
 
 **Perfume Data Preprocessing** · Python, Pandas, NumPy, Matplotlib, Seaborn
+
 Cleaning and exploring a perfume dataset: missing values, duplicates, type conversion, outliers, correlation and EDA.
+
 [<img src="assets/icons/github.svg" alt="Perfume data project code" width="15" />](https://github.com/khalidsamy/Perfume-Data-Preprocessing-Project)
 
 **Flutter multi-service hub** · Dart, Flutter
+
 University coursework app with five screens: e-commerce, food delivery, movies, a student portal and a home hub.
+
 [<img src="assets/icons/github.svg" alt="Flutter hub code" width="15" />](https://github.com/khalidsamy/flutter-multi-service-hub)
 
 **Greenify** · React
+
 Team graduation project: market research, competitor analysis and SWOT on the business side, React front end, testing and debugging on the technical side. No public repo.
 
 ## Tech stack
