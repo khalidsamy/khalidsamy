@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="28" viewBox="0 0 1200 28" role="img" aria-label="Animated cyan signal line">
+<title>Signal divider</title>
+<path d="M0 14H1200" stroke="#24262D" stroke-width="1"/>
+<path d="M0 14H1200" stroke="#65C8D0" stroke-width="2" stroke-dasharray="84 1116" stroke-linecap="round"><animate attributeName="stroke-dashoffset" from="1200" to="0" dur="6s" repeatCount="indefinite"/></path>
+<circle cx="600" cy="14" r="3" fill="#A8323E"><animate attributeName="r" values="2;4;2" dur="2.4s" repeatCount="indefinite"/></circle>
+</svg>
