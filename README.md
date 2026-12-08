@@ -1,149 +1,43 @@
-<h1 align="center">Hi 👋, I'm Khalid Samy</h1>
+### Khalid Samy
 
-<h3 align="center">
-Aspiring Data Analyst | Business Informatics & Digital Transformation Graduate
-</h3>
+Business Informatics and Digital Transformation graduate from Helwan National University. I build web apps with React and TypeScript, and I'm moving into data analysis with SQL, Excel and Power BI.
 
-<p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3500&pause=1000&color=38BDF8&center=true&vCenter=true&width=900&lines=Aspiring+Data+Analyst;Business+Informatics+Graduate;Power+BI+%7C+Excel+%7C+SQL;Turning+Data+Into+Insights+📊;Always+Learning+🚀" />
-</p>
+Giza, Egypt · [LinkedIn](https://www.linkedin.com/in/khalid-samy)
 
 ---
 
-## 👨‍💻 About Me
+## What I'm building
 
-🎓 Business Informatics & Digital Transformation Graduate from Helwan National University
+**[Masar · مسار](https://github.com/khalidsamy/masar)** — a free Arabic course that teaches Excel and data analysis step by step, with every lesson mirrored in English. React and TypeScript, deployed on Cloudflare Workers.
+[masar.masarlearn.workers.dev](https://masar.masarlearn.workers.dev/)
 
-📊 Passionate about **Data Analytics, Business Intelligence, and Data Visualization**
+**[Thabat](https://github.com/khalidsamy/thabat)** — a Quran memorisation tracker built around revision pacing and streaks instead of page counts. React 19 front end with an Express and MongoDB API ([thabat-backend](https://github.com/khalidsamy/thabat-backend)): JWT auth, progress analytics, a leaderboard and achievements.
 
-🌱 Currently learning **SQL & Python** to strengthen my analytical skills
-
-📈 Interested in solving real business problems using data
-
-🎯 Goal: Become a professional Data Analyst and continuously improve through practical projects
+**[Portfolio](https://github.com/khalidsamy/portfolio)** — my own site, React and Vite.
 
 ---
 
-# 🛠️ Tech Stack
+## Selected work
 
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=python,git,github,html,css,javascript,react" />
-
-<br><br>
-
-<img src="https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-
-</p>
+| Project | What it is | Built with |
+| --- | --- | --- |
+| [Perfume Data Preprocessing](https://github.com/khalidsamy/Perfume-Data-Preprocessing-Project) | Cleaning and exploring a perfume dataset: missing values, duplicates, type conversion, outliers, correlation, EDA | Python, Pandas, NumPy, Matplotlib, Seaborn |
+| [Ahmed Nasser portfolio](https://github.com/khalidsamy/ahmed-nasser-portfolio) | A portfolio site I built for a client | React, Vite, Tailwind, Framer Motion |
+| [EGY-Guide](https://github.com/HeshamM-088/egy) | Tourism platform from my DEPI graduation project, built with a team; the project placed in the top 10 of its track | React, Node, MongoDB |
+| [Flutter multi-service hub](https://github.com/khalidsamy/flutter-multi-service-hub) | A five-service app built for university coursework | Dart, Flutter |
 
 ---
 
-# 📚 Currently Learning
+## Tools
 
-- SQL for Data Analytics
-- Python for Data Analysis
-- Power BI
-- Microsoft Excel
-- Data Visualization
-- Business Intelligence
+**Comfortable with:** HTML, CSS, JavaScript, React, Git and GitHub, Vercel
+**Working knowledge:** TypeScript, Node.js and Express, MongoDB, Python with Pandas, SQL basics, Excel
+**Learning now:** SQL for data analysis, Power BI, Python for data analysis
 
 ---
 
-# 📂 Featured Projects
+## Background
 
-### 📊 Business Intelligence Dashboard
-
-Interactive Power BI dashboard built as part of my university coursework.
-
-**Highlights**
-
-- KPI Dashboard
-- Power Query
-- DAX Measures
-- Data Modeling
-- Interactive Reports
-
----
-
-### 🌸 Perfume Data Preprocessing
-
-Exploratory Data Analysis & Data Cleaning project using Python.
-
-**Tools**
-
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-
-🔗 Repository
-
-https://github.com/khalidsamy/Perfume-Data-Preprocessing-Project
-
----
-
-# 📈 GitHub Stats
-
-<p align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=khalidsamy&show_icons=true&theme=github_dark&hide_border=true"/>
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=khalidsamy&layout=compact&theme=github_dark&hide_border=true"/>
-
-</p>
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=khalidsamy&theme=github-dark&hide_border=true"/>
-
-</p>
-
----
-
-# 🏆 Certifications
-
-- EF SET English Certificate (B2 Upper Intermediate)
-- Digital Egypt Pioneers Initiative (DEPI)
-- LinkedIn Learning Certifications
-
----
-
-# 🌍 Connect With Me
-
-<p align="center">
-
-<a href="https://www.linkedin.com/in/khalid-samy/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:khalidsamy1231@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-</p>
-
----
-
-# 🎯 2026 Goals
-
-- Build a strong Data Analytics portfolio
-- Master SQL
-- Improve Power BI skills
-- Learn Python for Data Analysis
-- Land my first Data Analytics Internship
-
----
-
-<p align="center">
-
-⭐ <b>Learning consistently. Building practical projects. Growing one step at a time.</b>
-
-</p>
+- BSc in Business Informatics and Digital Transformation, Helwan National University. GPA 3.64, honours. Taught in English.
+- Digital Egypt Pioneers Initiative (DEPI), Digital Marketing and Creative Arts track.
+- Earlier: sales roles at Curva and Ranin, and short internships at iCareer, MINT by EG-Bank, CIB and DecodeLabs.
