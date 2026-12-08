@@ -39,7 +39,9 @@ Giza, Egypt · [LinkedIn](https://www.linkedin.com/in/khalid-samy)
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=khalidsamy&theme=github_dark" alt="Khalid's GitHub profile summary: contributions, repositories, stars, commits, pull requests and issues" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=khalidsamy&theme=github_dark" alt="Top languages by commit: JavaScript, TypeScript, Python, HTML, CSS" height="200" />
+  &nbsp;
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=khalidsamy&theme=github_dark&utcOffset=2" alt="Commits by hour of day, UTC+2" height="200" />
 </p>
 
 ---
