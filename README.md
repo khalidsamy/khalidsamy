@@ -52,7 +52,7 @@ Every entry below is on my [LinkedIn profile](https://www.linkedin.com/in/khalid
 **Other**
 - Digital Egypt Pioneers Initiative (DEPI), Digital Marketing Analytics Track, issued by Digital Egypt Pioneers Initiative - DEPI
 - [Introduction to Banking](http://credentials.corporatefinanceinstitute.com/9e6073b5-2294-4e42-8782-2665c413313e), United Latino Students Association, Jul 2023, credential ID 78618090
-- Financial education for youth, Centeral Bank of Egypt, Aug 2023
+- Financial education for youth, Central Bank of Egypt, Aug 2023
 
 ---
 
