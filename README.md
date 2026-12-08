@@ -8,6 +8,8 @@ Business Informatics and Digital Transformation graduate from Helwan National Un
 
 Giza, Egypt · [LinkedIn](https://www.linkedin.com/in/khalid-samy)
 
+Portfolio: [khalidsamy.pages.dev](https://khalidsamy.pages.dev)
+
 **Languages:** <img src="https://hatscripts.github.io/circle-flags/flags/eg.svg" height="14" alt="Egypt" /> Arabic, native &nbsp;·&nbsp; <img src="https://hatscripts.github.io/circle-flags/flags/gb.svg" height="14" alt="United Kingdom" /> English, B2 upper intermediate
 
 ---
@@ -19,7 +21,7 @@ Giza, Egypt · [LinkedIn](https://www.linkedin.com/in/khalid-samy)
 
 **[Thabat](https://github.com/khalidsamy/thabat)**: a Quran memorisation tracker built around revision pacing and streaks instead of page counts. React 19 front end with an Express and MongoDB API ([thabat-backend](https://github.com/khalidsamy/thabat-backend)): JWT auth, progress analytics, a leaderboard and achievements.
 
-**[Portfolio](https://github.com/khalidsamy/portfolio)**: my own site, React and Vite.
+**[Portfolio](https://khalidsamy.pages.dev)**: my own site, React and Vite, live at khalidsamy.pages.dev.
 
 ---
 
