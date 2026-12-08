@@ -30,9 +30,9 @@ Giza, Egypt · [LinkedIn](https://www.linkedin.com/in/khalid-samy)
 
 ## Tools
 
-**Comfortable with:** HTML, CSS, JavaScript, React, Git and GitHub, Vercel
-**Working knowledge:** TypeScript, Node.js and Express, MongoDB, Python with Pandas, SQL basics, Excel
-**Learning now:** SQL for data analysis, Power BI, Python for data analysis
+- **Comfortable with:** HTML, CSS, JavaScript, React, Git and GitHub, Vercel
+- **Working knowledge:** TypeScript, Node.js and Express, MongoDB, Python with Pandas, SQL basics, Excel
+- **Learning now:** SQL for data analysis, Power BI, Python for data analysis
 
 ---
 
