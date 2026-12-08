@@ -8,12 +8,12 @@ Giza, Egypt · [LinkedIn](https://www.linkedin.com/in/khalid-samy)
 
 ## What I'm building
 
-**[Masar · مسار](https://github.com/khalidsamy/masar)** — a free Arabic course that teaches Excel and data analysis step by step, with every lesson mirrored in English. React and TypeScript, deployed on Cloudflare Workers.
+**[Masar · مسار](https://github.com/khalidsamy/masar)**: a free Arabic course that teaches Excel and data analysis step by step, with every lesson mirrored in English. React and TypeScript, deployed on Cloudflare Workers.
 [masar.masarlearn.workers.dev](https://masar.masarlearn.workers.dev/)
 
-**[Thabat](https://github.com/khalidsamy/thabat)** — a Quran memorisation tracker built around revision pacing and streaks instead of page counts. React 19 front end with an Express and MongoDB API ([thabat-backend](https://github.com/khalidsamy/thabat-backend)): JWT auth, progress analytics, a leaderboard and achievements.
+**[Thabat](https://github.com/khalidsamy/thabat)**: a Quran memorisation tracker built around revision pacing and streaks instead of page counts. React 19 front end with an Express and MongoDB API ([thabat-backend](https://github.com/khalidsamy/thabat-backend)): JWT auth, progress analytics, a leaderboard and achievements.
 
-**[Portfolio](https://github.com/khalidsamy/portfolio)** — my own site, React and Vite.
+**[Portfolio](https://github.com/khalidsamy/portfolio)**: my own site, React and Vite.
 
 ---
 
