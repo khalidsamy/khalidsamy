@@ -28,11 +28,11 @@ A free Arabic course that teaches Excel and data analysis step by step. Lessons 
 
 [<img src="assets/icons/globe.svg" alt="masar.masarlearn.workers.dev" width="15" />](https://masar.masarlearn.workers.dev/) &nbsp; [<img src="assets/icons/github.svg" alt="Masar code" width="15" />](https://github.com/khalidsamy/masar)
 
-**Thabat** · React 19, Express, MongoDB
+**Thabat** · React 19
 
-A Quran memorisation tracker built around revision pacing and streaks instead of page counts. The React front end talks to an Express and MongoDB API with JWT auth, progress analytics, a leaderboard, achievements and an AI assistant.
+A Quran memorisation and revision-tracking project. The React frontend is in this repository, with a separate API repository linked below. The current deployed frontend does not render reliably, so this is presented as an in-progress project rather than a working live demo.
 
-[<img src="assets/icons/github.svg" alt="Thabat code" width="15" />](https://github.com/khalidsamy/thabat) · [API](https://github.com/khalidsamy/thabat-backend)
+[<img src="assets/icons/github.svg" alt="Thabat code" width="15" />](https://github.com/khalidsamy/thabat) · [API repository](https://github.com/khalidsamy/thabat-backend)
 
 **Ahmed Nasser portfolio** · React, Vite, Tailwind, Framer Motion
 
@@ -52,9 +52,9 @@ University coursework app with five screens: e-commerce, food delivery, movies, 
 
 [<img src="assets/icons/github.svg" alt="Flutter hub code" width="15" />](https://github.com/khalidsamy/flutter-multi-service-hub)
 
-**Greenify** · React
+**Greenify**
 
-Team graduation project: market research, competitor analysis and SWOT on the business side, React front end, testing and debugging on the technical side. No public repo.
+A team graduation project combining business research, including market research, competitor analysis and SWOT, with a React frontend and testing/debugging work. [Public team repository](https://github.com/GreenifyTech/Greenify-Frontend).
 
 ## Tech stack
 
@@ -81,7 +81,7 @@ SQL, Excel, Power BI, Pandas and Vercel are part of the work too, and the first 
 ## Activity
 
 <p align="center">
-  <img src="assets/activity.svg" alt="338 public contributions in the last 12 months, 23 active days, 17 public repositories" width="1120" />
+  <img src="assets/activity.svg" alt="Decorative activity illustration; no contribution totals or live statistics are represented" width="1120" />
 </p>
 
 ## Certifications
