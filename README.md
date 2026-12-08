@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=22&pause=1400&color=6E7681&center=true&vCenter=true&width=700&lines=Business+Informatics+graduate;React+and+TypeScript;Excel+and+data+analysis%2C+taught+in+Arabic" alt="Business Informatics graduate, React and TypeScript, Excel and data analysis taught in Arabic" />
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=22&pause=1400&color=6E7681&center=true&vCenter=true&width=700&lines=React+and+TypeScript;Excel%2C+SQL+and+data+analysis;Arabic+lessons+at+Masar" alt="React and TypeScript, Excel, SQL and data analysis, Arabic lessons at Masar" />
 </p>
 
 ### Khalid Samy
@@ -8,7 +8,7 @@ Business Informatics and Digital Transformation graduate from Helwan National Un
 
 Giza, Egypt · [LinkedIn](https://www.linkedin.com/in/khalid-samy)
 
-**Languages:** 🇪🇬 Arabic, native · 🇬🇧 English, B2 upper intermediate
+**Languages:** <img src="https://hatscripts.github.io/circle-flags/flags/eg.svg" height="14" alt="Egypt" /> Arabic, native &nbsp;·&nbsp; <img src="https://hatscripts.github.io/circle-flags/flags/gb.svg" height="14" alt="United Kingdom" /> English, B2 upper intermediate
 
 ---
 
