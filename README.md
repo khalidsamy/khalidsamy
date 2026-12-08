@@ -7,7 +7,7 @@
   &nbsp;&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/khalid-samy"><img src="assets/icons/linkedin.svg" alt="LinkedIn" width="26" /></a>
   &nbsp;&nbsp;&nbsp;
-  <a href="https://masar.masarlearn.workers.dev"><img src="assets/icons/globe.svg" alt="Masar" width="26" /></a>
+  <a href="https://khalidsamy.pages.dev"><img src="assets/icons/globe.svg" alt="Portfolio" width="26" /></a>
 </p>
 
 <p align="center">
