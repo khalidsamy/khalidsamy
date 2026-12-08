@@ -32,6 +32,14 @@ Giza, Egypt · [LinkedIn](https://www.linkedin.com/in/khalid-samy)
 | [EGY-Guide](https://github.com/HeshamM-088/egy) | Tourism platform from my DEPI graduation project, built with a team; the project placed in the top 10 of its track | React, Node, MongoDB |
 | [Flutter multi-service hub](https://github.com/khalidsamy/flutter-multi-service-hub) | A five-service app built for university coursework | Dart, Flutter |
 
+## Activity
+
+| Contributions, last year | Longest streak | Current streak |
+| --- | --- | --- |
+| 335 | 3 days | 3 days |
+
+Public contributions only, as of 8 Dec 2026.
+
 ---
 
 ## Tools
