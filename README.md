@@ -36,8 +36,28 @@ Giza, Egypt · [LinkedIn](https://www.linkedin.com/in/khalid-samy)
 
 ---
 
+## Certifications
+
+Every entry below is on my [LinkedIn profile](https://www.linkedin.com/in/khalid-samy), with a link to the public credential where one exists.
+
+**LinkedIn Learning**
+- [Generative AI: The Evolution of Thoughtful Online Search](https://www.linkedin.com/learning/certificates/f4364cac889dd2e05f8e3ecedd04005f9d6908d13af5283ab6a3eab42f43f686), Aug 2023
+- [Using Job Data to Find Jobs](https://www.linkedin.com/learning/certificates/b415143df6cccffb77e61db6acc180afde3a268838769e69ac592ef67388ea2c), Aug 2023
+- [Data Analytics: Dashboards vs. Data Stories](https://www.linkedin.com/learning/certificates/4cb0f813592a03ca6ce8b23e59c0bc82ec65b192ac9f09ed3ffe0dc45956903f), Jul 2023
+- [Get Ready for Generative AI](https://www.linkedin.com/learning/certificates/e2310ba0da58acb8a2d06719bec31aacd7863a38d764ef49731e38074e83f523), Jul 2023
+- [Improving Your Judgment for Better Decision-Making](https://www.linkedin.com/learning/certificates/0d9ca1fcd334352defec66611c53910006169c2ece3c62f70cc00b3652c2c08c), Jul 2023
+- [Nano Tips for Answering Common Interview Questions with Tiffany Uman](https://www.linkedin.com/learning/certificates/892e2bcb774a923c0812ba9c58514637fd9ee5db7f23566f0d27e7d3108d8211), Jul 2023
+- LinkedIn Nano Tips for Digital Networking
+
+**Other**
+- Digital Egypt Pioneers Initiative (DEPI), Digital Marketing Analytics Track, issued by Digital Egypt Pioneers Initiative - DEPI
+- [Introduction to Banking](http://credentials.corporatefinanceinstitute.com/9e6073b5-2294-4e42-8782-2665c413313e), United Latino Students Association, Jul 2023, credential ID 78618090
+- Financial education for youth, Centeral Bank of Egypt, Aug 2023
+
+---
+
 ## Background
 
 - BSc in Business Informatics and Digital Transformation, Helwan National University. GPA 3.64, honours. Taught in English.
-- Digital Egypt Pioneers Initiative (DEPI), Digital Marketing and Creative Arts track.
+- Digital Egypt Pioneers Initiative (DEPI).
 - Earlier: sales roles at Curva and Ranin, and short internships at iCareer, MINT by EG-Bank, CIB and DecodeLabs.
