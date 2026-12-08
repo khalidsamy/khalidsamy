@@ -34,11 +34,13 @@ Giza, Egypt · [LinkedIn](https://www.linkedin.com/in/khalid-samy)
 
 ## Activity
 
-| Contributions, last year | Longest streak | Current streak |
-| --- | --- | --- |
-| 335 | 3 days | 3 days |
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=khalidsamy&theme=github-dark&hide_border=true" alt="Khalid's GitHub streak: current streak, longest streak and total contributions" />
+</p>
 
-Public contributions only, as of 8 Dec 2026.
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=khalidsamy&theme=github_dark" alt="Khalid's GitHub profile summary: contributions, repositories, stars, commits, pull requests and issues" />
+</p>
 
 ---
 
