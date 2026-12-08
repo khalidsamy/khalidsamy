@@ -90,3 +90,7 @@ Six LinkedIn Learning certificates, Jul and Aug 2023: Generative AI: The Evoluti
 
 - Introduction to Banking, United Latino Students Association, Jul 2023, credential ID 78618090
 - Financial education for youth, Central Bank of Egypt, Aug 2023
+
+<p align="center">
+  <img src="assets/footer.svg" alt="Keep learning, keep building" width="1120" />
+</p>
