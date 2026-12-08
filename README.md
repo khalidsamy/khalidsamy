@@ -1,110 +1,106 @@
-<div align="center">
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px" alt="developer" /> I'm Khalid Samy</h1>
 
-<img src="assets/banner.svg" alt="Khalid Samy | Front-end developer" width="100%" />
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Animated banner" width="100%" />
 
-<br/>
+## 📌 About Me
 
-<a href="https://khalidsamy.pages.dev"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
-<a href="https://www.linkedin.com/in/khalid-samy"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
-<a href="mailto:khalidsamy1231@gmail.com"><strong>Email</strong></a>
+- 💡 I'm a **Business Informatics graduate** and **Frontend Developer** who enjoys turning ideas into useful web experiences.
+- 🌱 I work with React and TypeScript, and I'm currently developing my skills in **Data Analytics** using SQL, Excel, Power BI, and Python.
+- 🎓 Helwan National University · GPA **3.65 / 4.00** · Excellent.
 
-<br/><br/>
+## 💻 Featured Projects
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=1400&color=65C8D0&center=true&vCenter=true&width=760&lines=Building+with+React+%26+TypeScript;Turning+ideas+into+useful+web+experiences;Business+Informatics+%7C+Data+Analytics+learner" alt="Building with React and TypeScript, turning ideas into useful web experiences, Business Informatics and Data Analytics learner" />
+- **[Masar · مسار](https://masar.masarlearn.workers.dev/)**  
+  A free Arabic learning platform for Excel and data analysis.  
+  <sub>React · TypeScript · Tailwind CSS · Vite · Cloudflare Workers · [Repository](https://github.com/khalidsamy/masar)</sub>
 
-</div>
+- **[Thabat · ثبات](https://github.com/khalidsamy/thabat)**  
+  A Quran memorisation and revision-tracking project. Currently in progress; the deployed frontend is not rendering reliably.  
+  <sub>React 19 · [Frontend](https://github.com/khalidsamy/thabat) · [Backend](https://github.com/khalidsamy/thabat-backend)</sub>
 
-<img src="assets/signal-divider.svg" width="100%" alt="" />
+- **[Ahmed Nasser Portfolio](https://ahmed-nasser-portfolio.vercel.app)**  
+  A portfolio website built for a client.  
+  <sub>React · Vite · Tailwind CSS · Framer Motion · [Repository](https://github.com/khalidsamy/ahmed-nasser-portfolio)</sub>
 
-## 01 / About
+- **[Perfume Data Preprocessing](https://github.com/khalidsamy/Perfume-Data-Preprocessing-Project)**  
+  A Python project covering data cleaning, preprocessing, and exploratory analysis.  
+  <sub>Python · Pandas · NumPy · Matplotlib · Seaborn</sub>
 
-I'm **Khalid Samy**, a front-end developer and Business Informatics graduate from **Helwan National University**.
+- **[Flutter Multi-Service Hub](https://github.com/khalidsamy/flutter-multi-service-hub)**  
+  A university coursework app bringing several service concepts into one Flutter application.  
+  <sub>Dart · Flutter</sub>
 
-I enjoy turning ideas into practical web experiences, working across UI implementation, responsive layouts, and debugging. My business background also shapes how I approach products: understand the problem, the people using it, and the value it should deliver.
+- **[Greenify](https://github.com/GreenifyTech/Greenify-Frontend)**  
+  A team graduation project involving frontend implementation and testing/debugging contributions.  
+  <sub>React · Frontend · Team project</sub>
 
-I'm also building my skills in **Data Analytics**, with a growing focus on SQL, Excel, Power BI, and Python.
+## 📊 GitHub Stats & Trophies
 
-<details>
-<summary><strong>More about my background</strong></summary>
-<br/>
+<p align="center">
+  <a href="https://github.com/khalidsamy">
+    <img src="https://www.gitskins.com/api/section/stats?username=khalidsamy&theme=github-dark&mode=dark" alt="Khalid's GitHub Stats" width="49%" />
+  </a>
+  <img src="https://streak-stats.demolab.com/?user=khalidsamy&theme=nightowl&hide_border=true&cache_seconds=86400" alt="Khalid's GitHub Streak" width="49%" />
+</p>
 
-- BBA in Business Informatics and Digital Transformation
-- GPA: **3.65 / 4.00**, Grade: **Excellent**
-- Digital Egypt Pioneers Initiative (DEPI): Frontend React and Digital Marketing tracks
-- Interested in the intersection of software, business, and data
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=khalidsamy&theme=github-dark&mode=dark" alt="Top Languages" width="80%" />
+</p>
 
-</details>
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=khalidsamy&theme=darkhub&no-frame=true&no-bg=true&margin-w=8" alt="GitHub Profile Trophies" width="100%" />
+</p>
 
-## 02 / Selected work
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=khalidsamy&theme=github-dark&mode=dark" alt="GitHub Activity Heatmap" width="100%" />
+</p>
 
-**[Masar · مسار](https://masar.masarlearn.workers.dev/)**  
-A free Arabic learning platform for Excel and data analysis, with lessons explained in Egyptian Arabic and English technical terminology.  
-<sub>React · TypeScript · Tailwind CSS · Vite · Cloudflare Workers · [Source code](https://github.com/khalidsamy/masar)</sub>
+## 🛠️ Languages & Tools
 
-**[Thabat · ثبات](https://github.com/khalidsamy/thabat)**  
-A Quran memorisation and revision-tracking project. The frontend and API are maintained in separate repositories. The current deployed frontend is not rendering reliably, so this is an in-progress project, not a live demo.  
-<sub>React 19 · [Frontend](https://github.com/khalidsamy/thabat) · [Backend](https://github.com/khalidsamy/thabat-backend)</sub>
+### Programming Languages
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dart/dart-original.svg" alt="Dart" width="48" height="48" />
+</p>
 
-**[Ahmed Nasser Portfolio](https://ahmed-nasser-portfolio.vercel.app)**  
-A portfolio website built for a client.  
-<sub>React · Vite · Tailwind CSS · Framer Motion · [Source code](https://github.com/khalidsamy/ahmed-nasser-portfolio)</sub>
+### Frontend
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vite/vite-original.svg" alt="Vite" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flutter/flutter-original.svg" alt="Flutter" width="48" height="48" />
+</p>
 
-**[Perfume Data Preprocessing](https://github.com/khalidsamy/Perfume-Data-Preprocessing-Project)**  
-A Python data preparation and exploration project covering missing values, duplicates, type conversion, outliers, correlation, and exploratory analysis.  
-<sub>Python · Pandas · NumPy · Matplotlib · Seaborn</sub>
+### Tools
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="GitHub" width="48" height="48" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="Visual Studio Code" width="48" height="48" />
+</p>
 
-**[Flutter Multi-Service Hub](https://github.com/khalidsamy/flutter-multi-service-hub)**  
-A university coursework app bringing several service concepts into one multi-screen Flutter application.  
-<sub>Dart · Flutter</sub>
+### Currently Learning
+<p align="center">
+  <img src="https://img.shields.io/badge/SQL-Learning-191B21?style=flat-square&logo=postgresql&logoColor=65C8D0" alt="SQL learning" />
+  <img src="https://img.shields.io/badge/Excel-Learning-191B21?style=flat-square&logo=microsoftexcel&logoColor=65C8D0" alt="Excel learning" />
+  <img src="https://img.shields.io/badge/Power%20BI-Learning-191B21?style=flat-square&logo=powerbi&logoColor=65C8D0" alt="Power BI learning" />
+</p>
 
-**[Greenify](https://github.com/GreenifyTech/Greenify-Frontend)**  
-A team graduation project combining business research with frontend implementation and testing/debugging contributions.  
-<sub>React · Frontend · Team project</sub>
+## 🔗 Connect with Me
 
-## 03 / Tech toolkit
+<p align="center">
+  <a href="https://www.linkedin.com/in/khalid-samy" target="_blank">
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" height="40" />
+  </a>
+  &nbsp;
+  <a href="mailto:khalidsamy1231@gmail.com">
+    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Email" width="40" height="40" />
+  </a>
+</p>
 
-<div align="center">
-
-**Frontend**
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,tailwind" alt="HTML, CSS, JavaScript, TypeScript, React, Vite and Tailwind CSS" />
-
-**Programming & tools**
-
-<img src="https://skillicons.dev/icons?i=python,dart,flutter,git,github,vscode" alt="Python, Dart, Flutter, Git, GitHub and VS Code" />
-
-**Currently developing**
-
-<img src="https://img.shields.io/badge/SQL-Learning-191B21?style=flat-square&logo=postgresql&logoColor=65C8D0" alt="SQL learning" />
-<img src="https://img.shields.io/badge/Excel-Learning-191B21?style=flat-square&logo=microsoftexcel&logoColor=65C8D0" alt="Excel learning" />
-<img src="https://img.shields.io/badge/Power%20BI-Learning-191B21?style=flat-square&logo=powerbi&logoColor=65C8D0" alt="Power BI learning" />
-
-</div>
-
-## 04 / Experience & learning
-
-- **DEPI · Frontend React track**  
-  React, JavaScript, Git/GitHub, UI testing, and debugging.
-
-- **DEPI · Digital Marketing track**  
-  Content strategy, social media, market research, and campaign performance analysis.
-
-- **MINT by EG-Bank · Professional Skills Workshop**  
-  Communication, teamwork, leadership, and problem-solving.
-
-## 05 / Certifications
-
-- Six LinkedIn Learning certificates in data analytics, generative AI, job research, and decision-making. [View on LinkedIn](https://www.linkedin.com/in/khalid-samy)
-- Introduction to Banking · United Latino Students Association
-- Financial Education for Youth · Central Bank of Egypt
-
-<img src="assets/activity.svg" width="100%" alt="Learning, building and improving activity illustration" />
-
-<div align="center">
-
-<a href="https://khalidsamy.pages.dev"><strong>Explore my portfolio</strong></a> &nbsp;·&nbsp;
-<a href="https://www.linkedin.com/in/khalid-samy"><strong>Connect on LinkedIn</strong></a>
-
-<img src="assets/footer.svg" width="100%" alt="Keep learning. Keep building." />
-
-</div>
+<p align="center">
+  <sub>Thanks for visiting my profile! ⭐</sub>
+</p>
