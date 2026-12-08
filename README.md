@@ -1,96 +1,110 @@
-<p align="center">
-  <img src="assets/banner.svg" alt="Khalid Samy, front-end developer in Giza, Egypt" width="1120" />
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/khalidsamy"><img src="assets/icons/github.svg" alt="GitHub" width="26" /></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/khalid-samy"><img src="assets/icons/linkedin.svg" alt="LinkedIn" width="26" /></a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://khalidsamy.pages.dev"><img src="assets/icons/globe.svg" alt="Portfolio" width="26" /></a>
-</p>
+<img src="assets/banner.svg" alt="Khalid Samy | Front-end developer" width="100%" />
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?weight=500&size=20&pause=1600&color=65C8D0&center=true&vCenter=true&width=760&lines=React+and+TypeScript;Node.js+and+Express;Excel%2C+SQL+and+Power+BI;Arabic+lessons+at+Masar" alt="React and TypeScript, Node.js and Express, Excel, SQL and Power BI, Arabic lessons at Masar" />
-</p>
+<br/>
 
-## About
+<a href="https://khalidsamy.pages.dev"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
+<a href="https://www.linkedin.com/in/khalid-samy"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
+<a href="mailto:khalidsamy1231@gmail.com"><strong>Email</strong></a>
 
-I'm a front-end developer in Giza, Egypt. I build web apps with React and TypeScript, and I'm working through the data side: SQL, Excel and Power BI.
+<br/><br/>
 
-I graduated in 2026 with a BBA in Business Informatics and Digital Transformation from Helwan National University, grade Excellent, GPA 3.65. That background is why I ask what a screen is for before I ask what it looks like. I also write free Arabic lessons on Excel and data analysis at Masar.
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=1400&color=65C8D0&center=true&vCenter=true&width=760&lines=Building+with+React+%26+TypeScript;Turning+ideas+into+useful+web+experiences;Business+Informatics+%7C+Data+Analytics+learner" alt="Building with React and TypeScript, turning ideas into useful web experiences, Business Informatics and Data Analytics learner" />
 
-## Selected work
+</div>
 
-**Masar · مسار** · React, TypeScript, Cloudflare Workers
+<img src="assets/signal-divider.svg" width="100%" alt="" />
 
-A free Arabic course that teaches Excel and data analysis step by step. Lessons are in Egyptian Arabic with English technical terms, and every lesson is mirrored in English. Two lessons are live and more are on the way.
+## 01 / About
 
-[<img src="assets/icons/globe.svg" alt="masar.masarlearn.workers.dev" width="15" />](https://masar.masarlearn.workers.dev/) &nbsp; [<img src="assets/icons/github.svg" alt="Masar code" width="15" />](https://github.com/khalidsamy/masar)
+I'm **Khalid Samy**, a front-end developer and Business Informatics graduate from **Helwan National University**.
 
-**Thabat** · React 19
+I enjoy turning ideas into practical web experiences, working across UI implementation, responsive layouts, and debugging. My business background also shapes how I approach products: understand the problem, the people using it, and the value it should deliver.
 
-A Quran memorisation and revision-tracking project. The React frontend is in this repository, with a separate API repository linked below. The current deployed frontend does not render reliably, so this is presented as an in-progress project rather than a working live demo.
+I'm also building my skills in **Data Analytics**, with a growing focus on SQL, Excel, Power BI, and Python.
 
-[<img src="assets/icons/github.svg" alt="Thabat code" width="15" />](https://github.com/khalidsamy/thabat) · [API repository](https://github.com/khalidsamy/thabat-backend)
+<details>
+<summary><strong>More about my background</strong></summary>
+<br/>
 
-**Ahmed Nasser portfolio** · React, Vite, Tailwind, Framer Motion
+- BBA in Business Informatics and Digital Transformation
+- GPA: **3.65 / 4.00**, Grade: **Excellent**
+- Digital Egypt Pioneers Initiative (DEPI): Frontend React and Digital Marketing tracks
+- Interested in the intersection of software, business, and data
 
-A portfolio site I built for a client.
+</details>
 
-[<img src="assets/icons/globe.svg" alt="Ahmed Nasser portfolio, live site" width="15" />](https://ahmed-nasser-portfolio.vercel.app) &nbsp; [<img src="assets/icons/github.svg" alt="Ahmed Nasser portfolio code" width="15" />](https://github.com/khalidsamy/ahmed-nasser-portfolio)
+## 02 / Selected work
 
-**Perfume Data Preprocessing** · Python, Pandas, NumPy, Matplotlib, Seaborn
+**[Masar · مسار](https://masar.masarlearn.workers.dev/)**  
+A free Arabic learning platform for Excel and data analysis, with lessons explained in Egyptian Arabic and English technical terminology.  
+<sub>React · TypeScript · Tailwind CSS · Vite · Cloudflare Workers · [Source code](https://github.com/khalidsamy/masar)</sub>
 
-Cleaning and exploring a perfume dataset: missing values, duplicates, type conversion, outliers, correlation and EDA.
+**[Thabat · ثبات](https://github.com/khalidsamy/thabat)**  
+A Quran memorisation and revision-tracking project. The frontend and API are maintained in separate repositories. The current deployed frontend is not rendering reliably, so this is an in-progress project, not a live demo.  
+<sub>React 19 · [Frontend](https://github.com/khalidsamy/thabat) · [Backend](https://github.com/khalidsamy/thabat-backend)</sub>
 
-[<img src="assets/icons/github.svg" alt="Perfume data project code" width="15" />](https://github.com/khalidsamy/Perfume-Data-Preprocessing-Project)
+**[Ahmed Nasser Portfolio](https://ahmed-nasser-portfolio.vercel.app)**  
+A portfolio website built for a client.  
+<sub>React · Vite · Tailwind CSS · Framer Motion · [Source code](https://github.com/khalidsamy/ahmed-nasser-portfolio)</sub>
 
-**Flutter multi-service hub** · Dart, Flutter
+**[Perfume Data Preprocessing](https://github.com/khalidsamy/Perfume-Data-Preprocessing-Project)**  
+A Python data preparation and exploration project covering missing values, duplicates, type conversion, outliers, correlation, and exploratory analysis.  
+<sub>Python · Pandas · NumPy · Matplotlib · Seaborn</sub>
 
-University coursework app with five screens: e-commerce, food delivery, movies, a student portal and a home hub.
+**[Flutter Multi-Service Hub](https://github.com/khalidsamy/flutter-multi-service-hub)**  
+A university coursework app bringing several service concepts into one multi-screen Flutter application.  
+<sub>Dart · Flutter</sub>
 
-[<img src="assets/icons/github.svg" alt="Flutter hub code" width="15" />](https://github.com/khalidsamy/flutter-multi-service-hub)
+**[Greenify](https://github.com/GreenifyTech/Greenify-Frontend)**  
+A team graduation project combining business research with frontend implementation and testing/debugging contributions.  
+<sub>React · Frontend · Team project</sub>
 
-**Greenify**
+## 03 / Tech toolkit
 
-A team graduation project combining business research, including market research, competitor analysis and SWOT, with a React frontend and testing/debugging work. [Public team repository](https://github.com/GreenifyTech/Greenify-Frontend).
+<div align="center">
 
-## Tech stack
+**Frontend**
 
-<img src="https://img.shields.io/badge/JavaScript-111216?style=flat-square&logo=javascript&logoColor=65C8D0" alt="JavaScript" /> <img src="https://img.shields.io/badge/TypeScript-111216?style=flat-square&logo=typescript&logoColor=65C8D0" alt="TypeScript" /> <img src="https://img.shields.io/badge/Python-111216?style=flat-square&logo=python&logoColor=65C8D0" alt="Python" /> <img src="https://img.shields.io/badge/Dart-111216?style=flat-square&logo=dart&logoColor=65C8D0" alt="Dart" /> <img src="https://img.shields.io/badge/React-111216?style=flat-square&logo=react&logoColor=65C8D0" alt="React" /> <img src="https://img.shields.io/badge/HTML5-111216?style=flat-square&logo=html5&logoColor=65C8D0" alt="HTML5" /> <img src="https://img.shields.io/badge/CSS3-111216?style=flat-square&logo=css3&logoColor=65C8D0" alt="CSS3" /> <img src="https://img.shields.io/badge/Node.js-111216?style=flat-square&logo=nodedotjs&logoColor=65C8D0" alt="Node.js" /> <img src="https://img.shields.io/badge/Express-111216?style=flat-square&logo=express&logoColor=65C8D0" alt="Express" /> <img src="https://img.shields.io/badge/MongoDB-111216?style=flat-square&logo=mongodb&logoColor=65C8D0" alt="MongoDB" /> <img src="https://img.shields.io/badge/Git-111216?style=flat-square&logo=git&logoColor=65C8D0" alt="Git" /> <img src="https://img.shields.io/badge/GitHub-111216?style=flat-square&logo=github&logoColor=65C8D0" alt="GitHub" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,tailwind" alt="HTML, CSS, JavaScript, TypeScript, React, Vite and Tailwind CSS" />
 
-SQL, Excel, Power BI, Pandas and Vercel are part of the work too, and the first three are what I'm working through now rather than what I use daily.
+**Programming & tools**
 
-## Experience and training
+<img src="https://skillicons.dev/icons?i=python,dart,flutter,git,github,vscode" alt="Python, Dart, Flutter, Git, GitHub and VS Code" />
 
-**Digital Egypt Pioneers Initiative (DEPI), Digital Marketing track** · Apr 2024 – Dec 2024
+**Currently developing**
 
-- Analyzed campaign performance data and prepared structured reports to support content decisions.
-- Supported organic content strategy for a tourism company, contributing to a 15% increase in page followers without paid advertising.
-- Built a portfolio of 20+ digital marketing projects and practical tasks, using Meta Business Suite and Meta Ads Manager on a limited practical basis.
+<img src="https://img.shields.io/badge/SQL-Learning-191B21?style=flat-square&logo=postgresql&logoColor=65C8D0" alt="SQL learning" />
+<img src="https://img.shields.io/badge/Excel-Learning-191B21?style=flat-square&logo=microsoftexcel&logoColor=65C8D0" alt="Excel learning" />
+<img src="https://img.shields.io/badge/Power%20BI-Learning-191B21?style=flat-square&logo=powerbi&logoColor=65C8D0" alt="Power BI learning" />
 
-**Digital Egypt Pioneers Initiative (DEPI), Frontend React track**
+</div>
 
-- React.js, JavaScript, Git and GitHub, UI testing and debugging.
+## 04 / Experience & learning
 
-**MINT by EG-Bank, Professional Skills Workshop** · Sep 2023
+- **DEPI · Frontend React track**  
+  React, JavaScript, Git/GitHub, UI testing, and debugging.
 
-- One-week workshop covering communication, teamwork, leadership and problem-solving.
+- **DEPI · Digital Marketing track**  
+  Content strategy, social media, market research, and campaign performance analysis.
 
-## Activity
+- **MINT by EG-Bank · Professional Skills Workshop**  
+  Communication, teamwork, leadership, and problem-solving.
 
-<p align="center">
-  <img src="assets/activity.svg" alt="Decorative activity illustration; no contribution totals or live statistics are represented" width="1120" />
-</p>
+## 05 / Certifications
 
-## Certifications
+- Six LinkedIn Learning certificates in data analytics, generative AI, job research, and decision-making. [View on LinkedIn](https://www.linkedin.com/in/khalid-samy)
+- Introduction to Banking · United Latino Students Association
+- Financial Education for Youth · Central Bank of Egypt
 
-Six LinkedIn Learning certificates, Jul and Aug 2023: Generative AI: The Evolution of Thoughtful Online Search, Using Job Data to Find Jobs, Data Analytics: Dashboards vs. Data Stories, Get Ready for Generative AI, Improving Your Judgment for Better Decision-Making, and Nano Tips for Answering Common Interview Questions. Each one is on my [LinkedIn profile](https://www.linkedin.com/in/khalid-samy) with its credential.
+<img src="assets/activity.svg" width="100%" alt="Learning, building and improving activity illustration" />
 
-- Introduction to Banking, United Latino Students Association, Jul 2023, credential ID 78618090
-- Financial education for youth, Central Bank of Egypt, Aug 2023
+<div align="center">
 
-<p align="center">
-  <img src="assets/footer.svg" alt="Keep learning, keep building" width="1120" />
-</p>
+<a href="https://khalidsamy.pages.dev"><strong>Explore my portfolio</strong></a> &nbsp;·&nbsp;
+<a href="https://www.linkedin.com/in/khalid-samy"><strong>Connect on LinkedIn</strong></a>
+
+<img src="assets/footer.svg" width="100%" alt="Keep learning. Keep building." />
+
+</div>
