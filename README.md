@@ -1,8 +1,14 @@
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=22&pause=1400&color=6E7681&center=true&vCenter=true&width=700&lines=Business+Informatics+graduate;React+and+TypeScript;Excel+and+data+analysis%2C+taught+in+Arabic" alt="Business Informatics graduate, React and TypeScript, Excel and data analysis taught in Arabic" />
+</p>
+
 ### Khalid Samy
 
 Business Informatics and Digital Transformation graduate from Helwan National University. I build web apps with React and TypeScript, and I'm moving into data analysis with SQL, Excel and Power BI.
 
 Giza, Egypt · [LinkedIn](https://www.linkedin.com/in/khalid-samy)
+
+**Languages:** 🇪🇬 Arabic, native · 🇬🇧 English, B2 upper intermediate
 
 ---
 
@@ -29,6 +35,10 @@ Giza, Egypt · [LinkedIn](https://www.linkedin.com/in/khalid-samy)
 ---
 
 ## Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,ts,nodejs,express,mongodb,py,git,github,vercel" alt="HTML, CSS, JavaScript, React, TypeScript, Node.js, Express, MongoDB, Python, Git, GitHub, Vercel" />
+</p>
 
 - **Comfortable with:** HTML, CSS, JavaScript, React, Git and GitHub, Vercel
 - **Working knowledge:** TypeScript, Node.js and Express, MongoDB, Python with Pandas, SQL basics, Excel
