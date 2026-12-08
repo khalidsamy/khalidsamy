@@ -1,46 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="306" viewBox="0 0 1120 306" role="img">
-<title>Khalid Samy activity illustration</title>
-<defs>
-  <pattern id="grid" width="11" height="11" patternUnits="userSpaceOnUse">
-    <rect x="0.5" y="0.5" width="8" height="8" fill="none" stroke="#24262D" stroke-width="1"/>
-  </pattern>
-</defs>
-<rect x="1" y="1" width="1118" height="304" rx="14" fill="#111216" stroke="#24262D"/>
-<text x="40" y="48" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="12" letter-spacing="5" fill="#65C8D0">ACTIVITY</text>
-<text x="40" y="112" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="34" font-weight="bold" fill="#F2F2F2">Learning. Building. Improving.</text>
-<rect x="40" y="134" width="34" height="3" fill="#A8323E"/>
-<text x="40" y="170" font-family="DejaVu Sans,Segoe UI,Arial,sans-serif" font-size="13" fill="#A5A7B0">A visual marker of ongoing practice, not a live contribution counter.</text>
-<rect x="40" y="208" width="1040" height="54" fill="url(#grid)"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="190" viewBox="0 0 1120 190" role="img">
+<title>Learning, building and improving</title>
+<defs><pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse"><rect x="1" y="1" width="8" height="8" fill="none" stroke="#24262D"/></pattern></defs>
+<rect x="1" y="1" width="1118" height="188" rx="14" fill="#111216" stroke="#24262D"/>
+<text x="34" y="42" font-family="Consolas,monospace" font-size="11" letter-spacing="4" fill="#65C8D0">IN PROGRESS</text>
+<text x="34" y="91" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" fill="#F2F2F2">Learning. Building. Improving.</text>
+<text x="34" y="120" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#A5A7B0">A steady practice of turning ideas into useful things.</text>
+<rect x="34" y="145" width="1052" height="18" fill="url(#grid)"/>
 <g fill="#65C8D0">
-  <rect x="520" y="219" width="8" height="8" opacity=".35"/>
-  <rect x="542" y="241" width="8" height="8" opacity=".6"/>
-  <rect x="553" y="230" width="8" height="8" opacity=".85"/>
-  <rect x="564" y="219" width="8" height="8" opacity=".45"/>
-  <rect x="575" y="241" width="8" height="8" opacity=".7"/>
-  <rect x="597" y="230" width="8" height="8" opacity=".35"/>
-  <rect x="608" y="219" width="8" height="8" opacity=".8"/>
-  <rect x="619" y="241" width="8" height="8" opacity=".55"/>
-  <rect x="641" y="230" width="8" height="8" opacity=".95"/>
-  <rect x="652" y="219" width="8" height="8" opacity=".45"/>
-  <rect x="674" y="241" width="8" height="8" opacity=".7"/>
-  <rect x="685" y="230" width="8" height="8" opacity=".35"/>
-  <rect x="707" y="219" width="8" height="8" opacity=".8"/>
-  <rect x="718" y="241" width="8" height="8" opacity=".5"/>
-  <rect x="740" y="230" width="8" height="8" opacity=".9"/>
-  <rect x="762" y="219" width="8" height="8" opacity=".4"/>
-  <rect x="773" y="241" width="8" height="8" opacity=".75"/>
-  <rect x="795" y="230" width="8" height="8" opacity=".5"/>
-  <rect x="817" y="219" width="8" height="8" opacity=".9"/>
-  <rect x="828" y="241" width="8" height="8" opacity=".45"/>
-  <rect x="850" y="230" width="8" height="8" opacity=".7"/>
-  <rect x="872" y="219" width="8" height="8" opacity=".35"/>
-  <rect x="883" y="241" width="8" height="8" opacity=".8"/>
-  <rect x="905" y="230" width="8" height="8" opacity=".55"/>
-  <rect x="927" y="219" width="8" height="8" opacity=".9"/>
-  <rect x="938" y="241" width="8" height="8" opacity=".4"/>
-  <rect x="960" y="230" width="8" height="8" opacity=".75"/>
-  <rect x="982" y="219" width="8" height="8" opacity=".5"/>
-  <rect x="1004" y="241" width="8" height="8" opacity=".85"/>
-  <rect x="1026" y="230" width="8" height="8" opacity=".4"/>
-</g>
-</svg>
+<circle cx="490" cy="154" r="3"><animate attributeName="opacity" values=".2;1;.2" dur="2.2s" repeatCount="indefinite"/></circle>
+<circle cx="514" cy="154" r="3"><animate attributeName="opacity" values="1;.2;1" dur="2.2s" begin=".3s" repeatCount="indefinite"/></circle>
+<circle cx="538" cy="154" r="3"><animate attributeName="opacity" values=".2;1;.2" dur="2.2s" begin=".6s" repeatCount="indefinite"/></circle>
+<circle cx="562" cy="154" r="3"><animate attributeName="opacity" values="1;.2;1" dur="2.2s" begin=".9s" repeatCount="indefinite"/></circle>
+<circle cx="586" cy="154" r="3"><animate attributeName="opacity" values=".2;1;.2" dur="2.2s" begin="1.2s" repeatCount="indefinite"/></circle>
+</g></svg>
