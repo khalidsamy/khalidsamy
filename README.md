@@ -24,7 +24,7 @@ I graduated in 2026 with a BBA in Business Informatics and Digital Transformatio
 
 **Greenify**
 
-A team graduation project combining business research, including market research, competitor analysis and SWOT, with a React frontend and testing/debugging work. [Public team repository](https://github.com/GreenifyTech/Greenify-Frontend).
+A plant storefront with an AI plant doctor, a bouquet builder and care guides. I built the React front end against a FastAPI service. [Public team repository](https://github.com/GreenifyTech/Greenify-Frontend).
 
 **Masar · مسار** · React, TypeScript, Cloudflare Workers
 
