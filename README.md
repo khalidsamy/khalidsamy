@@ -10,6 +10,10 @@
 
 ## 💻 Featured Projects
 
+- **[Greenify](https://github.com/GreenifyTech/Greenify-Frontend)**  
+  A team graduation project involving frontend implementation and testing/debugging contributions.  
+  <sub>React · Frontend · Team project</sub>
+
 - **[Masar · مسار](https://masar.masarlearn.workers.dev/)**  
   A free Arabic learning platform for Excel and data analysis.  
   <sub>React · TypeScript · Tailwind CSS · Vite · Cloudflare Workers · [Repository](https://github.com/khalidsamy/masar)</sub>
@@ -29,10 +33,6 @@
 - **[Flutter Multi-Service Hub](https://github.com/khalidsamy/flutter-multi-service-hub)**  
   A university coursework app bringing several service concepts into one Flutter application.  
   <sub>Dart · Flutter</sub>
-
-- **[Greenify](https://github.com/GreenifyTech/Greenify-Frontend)**  
-  A team graduation project involving frontend implementation and testing/debugging contributions.  
-  <sub>React · Frontend · Team project</sub>
 
 ## 📊 GitHub Stats & Trophies
 
